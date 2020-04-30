@@ -44,12 +44,12 @@ If you are trying to add another section please refer to the UA bootstrap docume
 </div>```
 
 
-Add section title header update
+# header update
 
 
 if you were trying to update the way that the header looks the banner at the top open either the student or the art exhibition HTML.Modifications occur in the first element of the body known as the header tag. If you are trying to change the background to a different color update the class from BG blue whatever background color you would like. The color naming rules can be found in the UA bootstrap documentation link here you a bootstrap.
 
-Add section title updating alert message
+# updating alert message
 in various parts of this application and alert will show up for the user if they are using a device that does not allow autoplay of media on its pages. If you wish to change the text that is contained within this alert you need to modify several different files.
 add src
 * art_exhibit.js
