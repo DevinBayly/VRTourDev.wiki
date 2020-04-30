@@ -1,1 +1,4 @@
 # Instructions: "Updating the animations"
+
+
+in order to update the animations that are occurring on the map within the student experience HTML some understanding of the D3 library is necessary. All of the for this animation is in the student experience JS within the source folder. To track the state of the animated lips we modify and refer to the animation data variable. The visual binding function creates an object that attaches a blip to each of the existing SVG circles anytime that the user clicks on one of these circles it updates the state of one of the animation data elements as soon as the state is changed from true to false the animation over that circle stops. If you want other features of the animation to change simply provide other attributes to be modified following the transition and duration section within the visual bindings restart method. for specific information about line-by-line functionality consult the source code. 
