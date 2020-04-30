@@ -41,7 +41,8 @@ If you are trying to add another section please refer to the UA bootstrap docume
     <div class="row">
         <div class="col-md-12">Your Columns content here</div>
     </div>
-</div>```
+</div>
+```
 
 
 # header update
