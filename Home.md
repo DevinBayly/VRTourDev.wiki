@@ -4,7 +4,12 @@ This wiki is meant to serve as the central point for information that will allow
 
 It will be split up into instructions on how to update the media for the standard web pages as well as instructions for modifying the virtual reality scenes that are built using the A-frame JavaScript webvr library
 
-Will be organized buy names of files and within each of those will be relevant information included for the modification of that source file
+## Terminology
+
+* Map Pages
+    * These refer to the html pages that have SVG maps on them 
+* VR scenes
+    * This refers to the html pages that contain A-frame scenes in them
 
 ## Hosting questions
 This section will cover information related to hosting options outside of GitHub pages. Read this section if you are interested in running this on your own server.
