@@ -1,4 +1,3 @@
-# Instructions: "Move Icons In Scenes To New Locations"
 
 Icons in the scene are located with two pieces of information: their position and their rotation. The webvr library known as a-frame makes it easy to modified these positions using what's known as the a-frame inspector. This interface can be shown by pressing `ctrl-alt-i` when viewing a virtual reality scene built using a frame on the web. Objects in the scene such as the info icons can now be positioned or rotated.
 

@@ -1,4 +1,3 @@
-# Instructions: "Change Text Within Individual Pages"
 Enroute to change text within each individual page you will need a text editor and a local copy of the repository. Navigate to the directory in which you cloned the github repository and open the html file that you would like to edit in your code everywhere. Almost all of the text that is important to modify is actually a paragraph element `<p>` within a ua bootstrap `<div class="container">`. If you are not trying to create a brand new section then all you need to do is modify the paragraph text.
 
 **example**

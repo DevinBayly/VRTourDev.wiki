@@ -1,4 +1,3 @@
-# Instructions: "Update The Look And Feel Of Info Icons"
 
 In order to understand how to update the look and feel of info icons you must understand a few things about the a-frame javascript webvr library. What is considered looking feel comes down to the value set for various attributes of a frame entities. For instance, in the code below you can see that there are attributes that specify material the source image the rotation and position of an info icon. Within the a-frame scene inspector all of these values can be modified and the results can be viewed, unfortunately those changes are specific to the live session. Reloading the page will not include any of the modifications to the a-frame entities attributes.
 

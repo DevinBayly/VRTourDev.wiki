@@ -1,4 +1,3 @@
-# Instructions: "Change Structure Of Webpage"
 If you are trying to update the structure of the webpage there are several steps that you must undertake. First ensure that you have a local copy of the repository and navigate to that directory and open any of the html files with your code editor. Much of the instructions here for updating the content of a webpage applies to any of the other htmls. Specific elements of the map pages such as art exhibition or student experience contain modification instructions that cannot be applied to the homepage.
 
 

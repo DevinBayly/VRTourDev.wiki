@@ -1,4 +1,3 @@
-# Instructions: "Substituting Video For Audio In The Current Application"
 
 There are several places in the application that audio is used and will eventually be substituted for video. These places are the homepage the art exhibit and the student experience, and all of the individual student vr scenes. The individual student vr scenes have a different layout for the audio so they will be described next.
 

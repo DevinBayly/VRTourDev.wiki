@@ -1,4 +1,3 @@
-# Instructions: "Changing User Interactions With The Map Svgs"
 
 This section describes the functionality provided by the d3 library. Given that d3 is a visualization library built to produce scalar vector graphic visualizations, we use d3 here for interacting with the scalar vector graphic objects that are our maps. In both of the javascript files `art_exhibit.js` and `student_experience.js` there is a function known as `floorselection` which loads a svg file using the `d3.xml` function and then binds various mouse events to all of the svg circles that are found within the drawing. If you wish to update the behavior of the program based off of `mouseover`, `mouseout`, or `click` simply change the function bodies of those following event bindings.
 Example `src/art_exhibit.js"

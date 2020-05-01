@@ -1,4 +1,3 @@
-# Instructions: "Update Scalar Vector Graphics Files"
 
 If you want to change the file that is provided for any of the map pages follow these steps. The actual svg files are loaded by the d3 javascript visualization library. For examples of the execution of an svg files load please look at the `floorselection` function within the `art_exhibit.js` or `student_experience.js` files. In order to put in a different svg file, all that you need to do is replace the path to the actual svg. An example follows below.
 

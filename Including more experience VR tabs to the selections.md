@@ -1,4 +1,3 @@
-# Instructions: "Including More Experience Vr Tabs To The Selections"
 
 To add more vr tabs you must edit the navbar of all of the existing html files that contain maps taking you into vr scenes. The existing ones at the time of this writing are the art exhibit and the student experience html. The first step would be adding a new `<li>` tag within the `<ul>` below. See below for an example of including a new element in the navigation tabs.
 
