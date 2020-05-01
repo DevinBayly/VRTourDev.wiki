@@ -14,10 +14,10 @@ The main difficulty comes from saving the changes to the info icon back to the s
 The ellipses here are meant to skip the other attributes that are set for the circle which is our info icon. If you wish to modify these attributes read the section on updating the look and feel of the info icons. 
 
 Go into a-frame scene.
-![](20200430t171249004035.png)
+![](20200430T171249004035.png)
 Enter inspector
-![](20200430t171311972601.png)
+![](20200430T171311972601.png)
 Use the transform arrows to drag to a new position, try not to click on the info icon, because it will open.
-![](20200430t171330966852.png)
+![](20200430T171330966852.png)
 Copy the position or rotation into the source code.
-![](20200430t171436863900.png)
+![](20200430T171436863900.png)
