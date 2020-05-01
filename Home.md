@@ -1,4 +1,4 @@
-# Welcome To The Vrtourdev Wiki!
+# Welcome To The VRTourDev Wiki!
 ## Introduction
 This Wiki is meant to serve as the central point for information that will allow users to recreate the virtual reality tour done here for the BIO5 institute.
 
