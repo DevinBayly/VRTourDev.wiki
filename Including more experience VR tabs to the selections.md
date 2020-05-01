@@ -11,7 +11,7 @@ Either`student_experience.html` or `art_exhibit.html`
             <li role="presentation" class="active"><a href="art_tour_bootstrap.html">Art Exhibition</a></li>
             <li role="presentation"><a onclick="videoShow()">Replay Instruction Audio</a></li>
             <li role="presentation"><a href="student_experience.html">Student Experience</a></li>
-            <li role="presentation"><a target="_blank" href="https://bio5.org/">BIO5 Website</a></li>
+            <li role="presentation"><a target="_blank" href="https://BIO5.org/">BIO5 Website</a></li>
             <li role="presentation"><a target="_blank" href="new_vr_experience.html">New VR experience</a></li>
         </ul>
     </div>

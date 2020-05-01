@@ -1,15 +1,15 @@
 # Welcome To The Vrtourdev Wiki!
 ## Introduction
-This wiki is meant to serve as the central point for information that will allow users to recreate the virtual reality tour done here for the bio5 institute .
+This Wiki is meant to serve as the central point for information that will allow users to recreate the virtual reality tour done here for the BIO5 institute.
 
 It will be split up into instructions on how to update the media for the standard web pages as well as instructions for modifying the virtual reality scenes that are built using the a-frame javascript webvr library
 
 ## Terminology
 
-* map pages
-    * these refer to the html pages that have svg maps on them 
-* vr scenes
-    * this refers to the html pages that contain a-frame scenes in them
+* Map pages
+    * These refer to the html pages that have svg maps on them 
+* Vr scenes
+    * This refers to the html pages that contain a-frame scenes in them
 
 ## Hosting Questions
 This section will cover information related to hosting options outside of github pages. Read this section if you are interested in running this on your own server.
@@ -17,25 +17,25 @@ This section will cover information related to hosting options outside of github
 
 
 ## Standard Media Web Pages Wikis
-Look into these wiki articles if you are looking to:
+Look into these Wiki articles if you are looking to:
 
-* change text within individual pages
-* update scalar vector graphics files
-* change structure of website
-* change layout of source files 
-* including more experience vr tabs to the selections
-* substituting video for audio in the current application
+* Change text within individual pages
+* Update scalar vector graphics files
+* Change structure of website
+* Change layout of source files 
+* Including more experience vr tabs to the selections
+* Substituting video for audio in the current application
 
 
 ## Specific Technologies
-These wikis go into detail about the tools used to create the animations in the `student_experience`, and virtual reality scene pages. Read these if you are hoping to:
+These Wikis go into detail about the tools used to create the animations in the `student_experience`, and virtual reality scene pages. Read these if you are hoping to:
 
-* move icons in scenes to new locations
-* change the image that is used in the icon
-* update the look and feel of info icons
-* change default positions of scene cameras
-* changing user interactions with the map svgs
-* updating the animations
+* Move icons in scenes to new locations
+* Change the image that is used in the icon
+* Update the look and feel of info icons
+* Change default positions of scene cameras
+* Changing user interactions with the map svgs
+* Updating the animations
 
 
 ## File Structure

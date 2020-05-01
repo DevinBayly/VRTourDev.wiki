@@ -39,7 +39,7 @@ To modify the structure of the information in the footer in any of the html file
 
 # Modifying Structure Of Instruction Media
 
-Modifying the structure of the instruction media overlay it's somewhat complicated as it is an element that is not displayed at all times. It should also be noted that this element is specific to the student experience in the art exhibit html. For information about making edits to these audio files please refer to the section on substituting video for audio in the current application add wiki link here.
+Modifying the structure of the instruction media overlay it's somewhat complicated as it is an element that is not displayed at all times. It should also be noted that this element is specific to the student experience in the art exhibit html. For information about making edits to these audio files please refer to the section on substituting video for audio in the current application add Wiki link here.
 ```
  <div id="video_elements">
         <div class="overlay">
