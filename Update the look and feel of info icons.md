@@ -1,6 +1,6 @@
-# Instructions: "Update the look and feel of info icons"
+# Instructions: "Update The Look And Feel Of Info Icons"
 
-In order to understand how to update the look and feel of info icons you must understand a few things about the A-frame JavaScript WebVR library. What is considered looking feel comes down to the value set for various attributes of a frame entities. For instance, in the code below you can see that there are attributes that specify material The source image the rotation and position of an info icon. Within the A-frame scene inspector all of these values can be modified and the results can be viewed, unfortunately those changes are specific to the live session. Reloading the page will not include any of the modifications to the A-frame entities attributes.
+In order to understand how to update the look and feel of info icons you must understand a few things about the a-frame javascript webvr library. What is considered looking feel comes down to the value set for various attributes of a frame entities. For instance, in the code below you can see that there are attributes that specify material the source image the rotation and position of an info icon. Within the a-frame scene inspector all of these values can be modified and the results can be viewed, unfortunately those changes are specific to the live session. Reloading the page will not include any of the modifications to the a-frame entities attributes.
 
 ```
         <a-circle animation="property:material.emissive;to:#D2A5A5;dir:alternate;easing:linear;dur:1000;loop:true" material="emissive: #000000;emissiveIntensity: .3;side: double;src: info.png"
@@ -17,7 +17,7 @@ In order to persist your changes you must right new values in to replace the exi
             position="-19.32846 -3.27879 4.17347"></a-circle animation="property:material.emissive;to:#D2A5A5;dir:alternate;easing:linear;dur:1000;loop:true">
 ```
 
-To better understand how to update these attributes please consult the A-frame documentation for things such as [animation](https://aframe.io/docs/1.0.0/components/animation.html) or [material](https://aframe.io/docs/1.0.0/components/material.html#sidebar). To make changes to the behavior of user interaction in the scene one must understand how to write custom a frame components and look at the source code on the definition for the `mlisten` component at the top of all A-frame scenes related to this project.
+To Better Understand How To Update These Attributes Please Consult The A-Frame Documentation For Things Such As [Animation](Https://Aframe.Io/Docs/1.0.0/Components/Animation.Html) Or [Material](Https://Aframe.Io/Docs/1.0.0/Components/Material.Html#Sidebar). To make changes to the behavior of user interaction in the scene one must understand how to write custom a frame components and look at the source code on the definition for the `mlisten` component at the top of all a-frame scenes related to this project.
 
 ```
   <script>

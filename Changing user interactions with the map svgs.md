@@ -1,7 +1,7 @@
-# Instructions: "Changing user interactions with the map svgs"
+# Instructions: "Changing User Interactions With The Map Svgs"
 
-This section describes the functionality provided by the D3 library. Given that D3 is a visualization library built to produce scalar vector graphic visualizations, we use D3 here for interacting with the scalar vector graphic objects that are our maps. In both of the JavaScript files `art_exhibit.js` and `student_experience.js` there is a function known as `floorSelection` which loads a SVG file using the `d3.xml` function and then binds various mouse events to all of the SVG circles that are found within the drawing. If you wish to update the behavior of the program based off of `mouseover`, `mouseout`, or `click` simply change the function bodies of those following event bindings.
-example `src/art_exhibit.js"
+This section describes the functionality provided by the d3 library. Given that d3 is a visualization library built to produce scalar vector graphic visualizations, we use d3 here for interacting with the scalar vector graphic objects that are our maps. In both of the javascript files `art_exhibit.js` and `student_experience.js` there is a function known as `floorselection` which loads a svg file using the `d3.xml` function and then binds various mouse events to all of the svg circles that are found within the drawing. If you wish to update the behavior of the program based off of `mouseover`, `mouseout`, or `click` simply change the function bodies of those following event bindings.
+Example `src/art_exhibit.js"
 ```
     d3.xml(`resources/newest_floormaps/${floorFile}`).then(data => {
         // append using node
@@ -29,6 +29,6 @@ example `src/art_exhibit.js"
     })
 ```
 
-Upon inspection of this section of the JavaScript files student experience and art exhibit you will notice that the `window` object and its `open` and `focus` functions are being used. This gives permission to scripts in the new tab to close the new tab. Without this, the xicons in the top right wouldn't function. 
+Upon inspection of this section of the javascript files student experience and art exhibit you will notice that the `window` object and its `open` and `focus` functions are being used. This gives permission to scripts in the new tab to close the new tab. Without this, the xicons in the top right wouldn't function. 
 
-This is also a good example of how to attach functionality to new svgs. Simply replace the path used above `resources/newest_floormaps/${floorFile}` for the place where your new tab's map lives in the new tab's javascript file.
+This is also a good example of how to attach functionality to new svgs. Simply replace the path used above `resources/newest_floormaps/${floorfile}` for the place where your new tab's map lives in the new tab's javascript file.
