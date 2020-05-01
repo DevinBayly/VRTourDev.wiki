@@ -35,7 +35,7 @@ becomes
     </div>
 ```
 
-If you are trying to add another section please refer to the UA bootstrap documentation about how to create grid elements [ua Bootstrap](http://uadigital.arizona.edu/ua-bootstrap/). In summary of this you only need to wrap a div.container around some number of div.rows containing some number of div.columns-md-12 according to the structure "html-element.class"  
+If you are trying to add another section please refer to the UA bootstrap documentation about how to create grid elements [ua Bootstrap](http://uadigital.arizona.edu/ua-bootstrap/). In summary of this you only need to wrap a `div.container` around some number of `div.rows` containing some number of `div.columns-md-12` according to the structure "html-element.class"  
 
 ```<div class="container">
     <div class="row">
@@ -45,22 +45,22 @@ If you are trying to add another section please refer to the UA bootstrap docume
 ```
 
 
-# header update
+# Header Update
 
 
-if you were trying to update the way that the header looks the banner at the top open either the student or the art exhibition HTML.Modifications occur in the first element of the body known as the header tag. If you are trying to change the background to a different color update the class from BG blue whatever background color you would like. The color naming rules can be found in the UA bootstrap documentation [ua Bootstrap](http://uadigital.arizona.edu/ua-bootstrap/).
+If you were trying to update the way that the header looks the banner at the top open either the student or the art exhibition HTML.Modifications occur in the first element of the body known as the header tag. If you are trying to change the background to a different color update the class from `bg-blue` to whatever background color you would like. The color naming rules can be found in the UA bootstrap documentation [ua Bootstrap](http://uadigital.arizona.edu/ua-bootstrap/).
 
-# updating alert message
-in various parts of this application and alert will show up for the user if they are using a device that does not allow autoplay of media on its pages. If you wish to change the text that is contained within this alert you need to modify several different files.
-add src
-* art_exhibit.js
-* student_experience.js
-* index.js
+# Updating alert message
+In various parts of this application an alert will show up for the user if they are using a device that does not allow autoplay of media on its pages. If you wish to change the text that is contained within this alert you need to modify several different files.
+
+* src/art_exhibit.js
+* src/student_experience.js
+* src/index.js
 * the scene.html's of each student in the student experience
 
- in these files you'll find an actual alert function that follows the catch expression of the audio play function. All you have to do to change the messages update the string argument that is passed to alert
- ```
- alert(`Please enable browser autoplay to hear audio on this site.
+In these files you'll find an actual alert function that follows the catch expression of the audio play function. All you have to do to change the messages update the string argument that is passed to alert.
+```
+alert(`Please enable browser autoplay to hear audio on this site.
 
 Directions: Click the icon in your address bar to the left of the URL.
 
@@ -68,7 +68,7 @@ On mobile go to settings > advanced > media > allow autoplay.
 
 Or manually start the audio within each screen by clicking on the audio element.`)
 ```
- becomes
+Becomes
 ```
 alert(`your custom message`)
 ```
