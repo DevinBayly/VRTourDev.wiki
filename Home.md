@@ -3,8 +3,18 @@
 This Wiki is meant to serve as the central point for information that will allow users to recreate the virtual reality tour done here for the BIO5 institute.
 
 It will be split up into instructions on how to update the media for the standard web pages as well as instructions for modifying the virtual reality scenes that are built using the a-frame javascript webvr library
+## Recommended Understandings
+
+Knowing about the underlying tools is highly recommended for anyone interested in modifying this project. Please refer to these sources of documentation if you would like to better understand any or all of the following:
+* A-frame: https://aframe.io/docs/1.0.0/introduction/, https://aframe.io/aframe-school/
+* D3: https://d3js.org/, https://github.com/d3/d3/wiki, https://observablehq.com/@d3/learn-d3
+* Bootstrap (ua flavor): http://uadigital.arizona.edu/ua-bootstrap/, https://getbootstrap.com/docs/4.4/getting-started/introduction/, https://www.w3schools.com/bootstrap/
+
+Good luck!
 
 ## Terminology
+
+At different points in the documentation I will refer to files by the following names. 
 
 * Map pages
     * These refer to the html pages that have svg maps on them 
